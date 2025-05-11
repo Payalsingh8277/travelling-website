@@ -1,0 +1,19 @@
+.testimonial-slider {
+    display: flex;
+    overflow-x: auto; 
+    scroll-snap-type: x mandatory;
+    gap: 20px;
+    padding-bottom: 15px; 
+}
+.testimonial-item {
+    flex: 0 0 auto;
+    width: 300px; 
+    scroll-snap-align: start;
+}
+.testimonial-slider::-webkit-scrollbar {
+    display: none; 
+}
+.testimonial-slider {
+    -ms-overflow-style: none;  
+    scrollbar-width: none;  
+}

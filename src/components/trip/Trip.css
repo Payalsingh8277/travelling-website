@@ -1,0 +1,174 @@
+
+.section-container {
+    max-width: 1200px;
+    margin: 50px auto; /* Add space above and below the section */
+    padding: 0 15px;
+    text-align: center; /* Center align the title and description */
+    align-items: normal;
+}
+
+.section-title {
+    font-size: 2.5em;
+    color: #333;
+    margin-bottom: 15px;
+    font-weight: 600; /* Poppins Semi-bold */
+}
+
+.section-description {
+    font-size: 1.1em;
+    color: #666;
+    margin-bottom: 40px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.package-columns {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Three columns, responsive */
+    gap: 25px; /* Space between columns */
+    text-align: left; /* Align column content to the left */
+}
+
+.package-column {
+    background-color: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.column-title {
+    background-color: #333; /* Dark background for column title */
+    color: #fff;
+    padding: 15px 20px;
+    font-size: 1.3em;
+    font-weight: 500; /* Poppins Medium */
+}
+
+.package-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.package-item {
+    display: flex;
+    justify-content: space-between; /* Space out the name/price and rating/icon */
+    align-items: center;
+    padding: 15px 20px;
+    border-bottom: 1px solid #eee; /* Separator line */
+    transition: background-color 0.3s ease;
+}
+
+.package-item:last-child {
+    border-bottom: none; /* No border on the last item */
+}
+
+.package-item:hover {
+    background-color: #f9f9f9; /* Subtle hover effect */
+}
+
+.package-details {
+    flex-grow: 1; /* Allows details to take up available space */
+    margin-right: 10px; /* Space between details and rating/icon */
+}
+
+.package-name {
+    font-size: 1.1em;
+    color: #333;
+    margin-bottom: 5px;
+    font-weight: 500; /* Poppins Medium */
+}
+
+.package-price {
+    font-size: 0.95em;
+    color: #666;
+}
+
+.package-rating {
+    display: flex;
+    align-items: center;
+    font-size: 0.9em;
+    color: #fff;
+}
+
+.rating-score {
+    background-color: #28a745; /* Green background for rating */
+    padding: 3px 8px;
+    border-radius: 4px;
+    margin-left: 5px;
+    font-weight: bold;
+}
+
+ .icon {
+    color: #666; /* Default icon color */
+    font-size: 1.1em;
+    margin-right: 5px;
+    /* You would typically use an icon library like Font Awesome here */
+    /* For this example, we'll just use text placeholders */
+}
+
+/* Styling for "Coming soon" items */
+.package-item.coming-soon {
+    color: #999;
+    font-style: italic;
+}
+
+.package-item.coming-soon .package-name,
+.package-item.coming-soon .package-price {
+     color: #999;
+}
+
+.package-item.coming-soon .rating-score {
+     background-color: #ccc; /* Grey background for coming soon rating placeholder */
+}
+
+ .package-item.coming-soon .icon {
+     color: #ccc; /* Grey icon for coming soon */
+ }
+
+ /* Responsive Adjustments */
+ @media (max-width: 768px) {
+    .section-title {
+        font-size: 2em;
+    }
+
+    .section-description {
+        font-size: 1em;
+    }
+
+     .package-columns {
+         gap: 20px;
+     }
+
+     .column-title {
+         font-size: 1.2em;
+     }
+
+     .package-item {
+         padding: 12px 15px;
+     }
+
+     .package-name {
+         font-size: 1em;
+     }
+
+     .package-price {
+         font-size: 0.9em;
+     }
+
+     .package-rating {
+         font-size: 0.85em;
+     }
+}
+
+ @media (max-width: 480px) {
+    .section-title {
+        font-size: 1.8em;
+    }
+
+     .package-columns {
+        grid-template-columns: 1fr; /* Stack columns */
+         gap: 25px; /* Restore gap between stacked columns */
+     }
+}

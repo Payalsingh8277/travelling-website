@@ -1,0 +1,219 @@
+.footer {
+    background-color: #2d3748; /* Dark gray background */
+    color: #f7fafc; /* Light text */
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+    background-image: url('https://jaipurtravels.co.in/assets/img/home/footer-bg.jpg');
+    background-color: #330066;
+    
+    /* Background image */
+    
+    
+}
+
+.footer-container {
+    max-width: 1200px; /* Match max-w-7xl */
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1rem;  /* Match px-4 */
+    padding-right: 1rem; /* Match px-4 */
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1fr; /* 1 column on small screens */
+    gap: 2rem;           /* Match gap-8 */
+}
+@media (min-width: 768px) {
+    .footer-grid{
+        grid-template-columns: repeat(4, 1fr); /* 4 columns on medium screens and up */
+    }
+}
+
+
+.footer-section {
+    margin-bottom: 0;
+}
+
+.footer-heading {
+    font-size: 1.25rem; /* Match text-lg */
+    font-weight: 600;      /* Match font-semibold */
+    color: #fff;         /* Match text-white */
+    margin-bottom: 1rem;
+}
+
+.footer-text {
+    color: #e2e8f0;      /* Match text-gray-300 */
+}
+
+.footer-awards {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;        /* Match gap-2 */
+}
+
+.award-icon {
+    height: 2rem;       /* Match h-8 */
+    color: #f6e05e;    /* Match text-yellow-400 */
+}
+
+.footer-blog-posts {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;        /* Match space-y-2 */
+}
+
+.footer-blog-post {
+    display: flex;
+    align-items: center;
+    gap: 1rem;          /* Match gap-4 */
+}
+
+.blog-image {
+    height: 2.5rem;       /* Match h-10 */
+    width: 2.5rem;        /* Match w-10 */
+    border-radius: 0.375rem; /* Match rounded-md */
+     background-color: rgba(255,255,255,0.2);
+}
+.blog-image.text-blue-400{
+    color: #60a5fa;
+}
+.blog-image.text-green-400{
+    color: #48bb78;
+}
+
+.blog-title {
+    font-weight: 500;      /* Match font-medium */
+    color: #fff;         /* Match text-white */
+}
+
+.blog-date {
+    font-size: 0.875rem;  /* Match text-sm */
+    color: #cbd5e0;      /* Match text-gray-400 */
+}
+
+.footer-tweets {
+    color: #cbd5e0;      /* Match text-gray-400 */
+}
+
+.footer-contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;        /* Match space-y-2 */
+}
+
+.footer-contact-item {
+    display: flex;
+    align-items: flex-start;  /* Match items-start */
+    gap: 0.5rem;        /* Match gap-2 */
+}
+
+.contact-icon {
+    height: 1.25rem;      /* Match h-5 */
+    width: 1.25rem;       /* Match w-5 */
+    color: #3b82f6;    /* Match text-blue-500 */
+    margin-top: 0.25rem;
+}
+
+.contact-text {
+    color: #e2e8f0;      /* Match text-gray-300 */
+}
+
+.footer-bottom {
+    margin-top: 3rem;      /* Match mt-12 */
+    padding-top: 1.5rem;    /* Match pt-6 */
+    border-top: 1px solid #4a5568; /* Match border-gray-700 */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;            /* Match gap-4 */
+}
+@media (min-width: 768px){
+    .footer-bottom {
+        flex-direction: row;
+    }
+}
+
+.footer-copyright {
+    font-size: 0.875rem;  /* Match text-sm */
+    color: #cbd5e0;      /* Match text-gray-400 */
+}
+
+.footer-social-links {
+    display: flex;
+    align-items: center;
+    gap: 1rem;            /* Match gap-4 */
+}
+
+.social-icon-button {
+    color: #cbd5e0;         /* Match text-gray-400 */
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+    padding: 0;
+    transition: color 0.2s ease;
+}
+
+.social-icon-button:hover {
+    color: #fff;         /* Match hover:text-white */
+}
+
+.social-icon {
+    height: 1.25rem;      /* Match h-5 */
+    width: 1.25rem;       /* Match w-5 */
+}
+
+.footer-legal-links {
+    display: flex;
+    align-items: center;
+    gap: 1rem;            /* Match gap-4 */
+    font-size: 0.875rem;  /* Match text-sm */
+    color: #cbd5e0;      /* Match text-gray-400 */
+}
+
+.legal-link {
+    color: #cbd5e0;      /* Match text-gray-400 */
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.legal-link:hover {
+    color: #fff;         /* Match hover:text-white */
+}
+.footer-scroll-top{
+    margin-top: 2rem;
+    display: flex;
+    justify-content: center;
+}
+
+.scroll-top-button {
+    background-color: #4a5568;  /* Match bg-gray-700 */
+    color: #fff;            /* Match text-white */
+    border-radius: 9999px;      /* Match rounded-full */
+    padding: 0.5rem;          /* Match p-2 */
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    border: none;
+}
+
+.scroll-top-button:hover {
+    background-color: #4a5568;  /* Match hover:bg-gray-600 */
+}
+
+.scroll-top-icon {
+    height: 1.5rem;       /* Match h-6 */
+    width: 1.5rem;        /* Match w-6 */
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border-width: 0;
+}

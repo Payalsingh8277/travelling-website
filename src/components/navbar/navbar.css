@@ -1,0 +1,171 @@
+.navbar {
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 0.5rem 1rem;
+    position: sticky;
+    bottom: 100%;
+    z-index: 50;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: #3b82f6;
+}
+
+.desktopMenu {
+    display: none;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+    .desktopMenu {
+        display: flex;
+    }
+}
+
+.navItem {
+    color: #6b7280;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.navItem:hover {
+    color: #3b82f6;
+}
+
+.desktopButtons {
+    display: none;
+    align-items: center;
+    gap: 1rem;
+}
+
+@media (min-width: 768px) {
+    .desktopButtons {
+        display: flex;
+    }
+}
+
+.startBookingButton,
+.callAnytimeButton {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border-radius: 0.375rem;
+}
+
+.callAnytimeButton {
+    background-color: #3b82f6;
+    color: #fff;
+}
+
+.callAnytimeButton:hover {
+    background-color: #2563eb;
+}
+
+.mobileMenuTrigger {
+    display: flex;
+}
+
+@media (min-width: 768px) {
+    .mobileMenuTrigger {
+        display: none;
+    }
+}
+
+.mobileMenuButton {
+    background: none;
+    border: none;
+    color: #6b7280;
+    cursor: pointer;
+}
+
+.mobileMenuButton:hover {
+    color: #3b82f6;
+}
+
+.menuIcon {
+    height: 1.5rem;
+    width: 1.5rem;
+}
+
+.mobileMenu {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 0;
+    right: 0;
+    background-color: #fff;
+    width: 75%;
+    height: 100vh;
+    border-left: 1px solid #e5e7eb;
+    padding-top: 2rem;
+    z-index: 100;
+}
+
+.mobileMenuHeader {
+    padding: 1rem;
+    text-align: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #3b82f6;
+}
+
+.mobileMenuItems {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem;
+}
+
+.mobileMenuItem {
+    color: #6b7280;
+    text-decoration: none;
+    font-size: 1.2rem;
+    transition: color 0.3s ease;
+}
+
+.mobileMenuItem:hover {
+    color: #3b82f6;
+}
+
+.mobileMenuBottom {
+    margin-top: auto;
+    padding: 1rem;
+}
+
+.mobileStartBookingButton,
+.mobileCallAnytimeButton {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.75rem;
+    text-decoration: none;
+    border-radius: 0.375rem;
+    width: 100%;
+}
+
+.mobileCallAnytimeButton {
+    background-color: #3b82f6;
+    color: #fff;
+}
+
+.mobileCallAnytimeButton:hover {
+    background-color: #2563eb;
+}
+
+.icon {
+    height: 1rem;
+    width: 1rem;
+}

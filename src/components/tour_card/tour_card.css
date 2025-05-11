@@ -1,0 +1,178 @@
+body {
+    font-family: sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* Align items to the top */
+    min-height: 100vh;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    max-width: 1000px;
+    width: 100%;
+}
+
+.card {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    width: 320px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #ddd; /* Added border */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Added transition for smooth hover effect */
+}
+
+/* Hover effect for the card */
+.card:hover {
+    transform: translateY(-5px); /* Slightly lift the card */
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2); /* Enhance shadow on hover */
+}
+
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: #007bff;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 0.8em;
+    font-weight: bold;
+}
+
+.card-content {
+    padding: 15px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card-content h2 {
+    font-size: 1.3em;
+    margin-top: 0;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.card-content .location {
+    font-size: 0.9em;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.details {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    font-size: 0.85em;
+    color: #555;
+}
+
+.details ul {
+    list-style: disc;
+    margin: 0;
+    padding-left: 20px;
+    flex-basis: 48%;
+}
+
+.details ul li {
+    margin-bottom: 5px;
+}
+
+.includes {
+    margin-bottom: 15px;
+    font-size: 0.85em;
+}
+
+.includes p {
+    margin: 5px 0;
+    color: #333;
+}
+
+.includes .tick {
+    color: green;
+    margin-right: 5px;
+    font-weight: bold;
+}
+
+.price-info {
+    border-top: 1px solid #eee;
+    padding-top: 15px;
+    margin-top: auto;
+}
+
+.price-disclaimer {
+    font-size: 0.8em;
+    color: #777;
+    margin-bottom: 5px;
+    text-align: left;
+}
+
+.price {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    text-align: right;
+}
+
+.price .amount {
+    font-size: 1.6em;
+    font-weight: bold;
+    color: #000;
+}
+
+.price .amount + span {
+    font-size: 0.9em;
+    color: #555;
+    margin-left: 5px;
+}
+
+
+.price .total-price {
+    font-size: 0.8em;
+    color: #666;
+    margin: 0;
+    line-height: 1.2;
+}
+
+/* Responsive adjustments */
+@media (max-width: 700px) {
+    .card-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 90%;
+        max-width: 350px;
+        margin-bottom: 20px;
+    }
+
+    .details {
+        flex-direction: column;
+    }
+
+    .details ul {
+        flex-basis: 100%;
+        margin-bottom: 10px;
+    }
+}

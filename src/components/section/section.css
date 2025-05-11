@@ -1,0 +1,18 @@
+
+.btn-custom-green {
+  transition: all 0.3s ease;
+}
+.btn-custom-green:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+/* Card hover effect */
+.tour-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+/* Ensure emojis are displayed with a good size */
+.emoji-icon {
+  font-size: 2.25rem; /* Equivalent to text-4xl in Tailwind */
+  line-height: 2.5rem; /* Equivalent to text-4xl in Tailwind */
+}
