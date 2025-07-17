@@ -1,6 +1,6 @@
 import React from 'react'
 import Slider from '../components/slider/Slider'
-import Tour_Card from '../components/tour_card/Tour_Card'
+import Tour_Card from '../components/tour_card/Tour_card'
 // import { tourPackages } from '../utils/packageData'
 import NeedATaxiSection from '../components/taxi/NeedATaxiSection'
 import Section from '../components/section/Section'
