@@ -54,7 +54,7 @@ const About = () => {
 
         <div className="mt-16 text-center">
           <h3 className="text-3xl font-bold text-indigo-600 mb-8 reveal">
-            Meet Our Core Team (Example)
+            Meet Our Core Team 
           </h3>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
             {/* Team Member 1 */}
@@ -63,11 +63,11 @@ const About = () => {
               style={{ transitionDelay: '0.1s' }}
             >
               <img
-                src="https://placehold.co/150x150/a78bfa/ffffff?text=RK"
+                src="https://placehold.co/150x150/a78bfa/ffffff?text=YM"
                 alt="Team Member 1"
                 className="w-32 h-32 rounded-full mx-auto mb-4 border-4 border-pink-200 object-cover"
               />
-              <h4 className="text-xl font-semibold text-pink-600">Rohan Kumar</h4>
+              <h4 className="text-xl font-semibold text-pink-600">Yogesh Kumar Meena</h4>
               <p className="text-gray-500 mb-2">Founder & CEO</p>
               <p className="text-sm text-gray-600">
                 "Passionate about travel and dedicated to providing the best rental

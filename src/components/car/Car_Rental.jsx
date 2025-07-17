@@ -10,7 +10,7 @@ const Car_Rental = () => {
      <p className="text-lg text-gray-600 text-center mb-12 max-w-2xl mx-auto reveal">Choose from a variety of cars, from compact hatchbacks for city tours to spacious SUVs for family trips.</p>
      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
        <div className="car-card bg-white rounded-xl shadow-lg overflow-hidden transform transition duration-500 reveal">
-         <img src="https://placehold.co/600x400/a78bfa/ffffff?text=Sedan+Car" alt="Sedan Car" className="w-full h-56 object-cover transition-transform duration-300" />
+         <img src="https://i.pinimg.com/1200x/0e/0d/a2/0e0da2818b70f0eed5f478bd4a893b13.jpg" alt="Sedan Car" className="w-full h-56 object-cover transition-transform duration-300" />
          <div className="p-6">
            <h3 className="text-2xl font-semibold text-indigo-700 mb-2">Comfort Sedan</h3>
            <p className="text-gray-600 mb-4 text-sm">Maruti Suzuki Dzire or similar</p>
@@ -26,10 +26,10 @@ const Car_Rental = () => {
          </div>
        </div>
        <div className="car-card bg-white rounded-xl shadow-lg overflow-hidden transform transition duration-500 reveal" style={{transitionDelay: '0.2s'}}>
-         <img src="https://placehold.co/600x400/818cf8/ffffff?text=SUV+Car" alt="SUV Car" className="w-full h-56 object-cover transition-transform duration-300" />
+         <img src="https://imgd.aeplcdn.com/1056x594/n/c6es93a_1572125.jpg?q=80" alt="SUV Car" className="w-full h-56 object-cover transition-transform duration-300" />
          <div className="p-6">
            <h3 className="text-2xl font-semibold text-indigo-700 mb-2">Spacious SUV</h3>
-           <p className="text-gray-600 mb-4 text-sm">Mahindra XUV500 or similar</p>
+           <p className="text-gray-600 mb-4 text-sm">Suzuki Ertiga</p>
            <div className="flex items-center text-sm text-gray-500 mb-4 space-x-4">
              <span className="flex items-center"><svg xmlns="http://www.w3.org/2000/svg" width={18} height={18} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" className="mr-1 text-pink-500"><path d="M17 18a2 2 0 0 0-2-2H9a2 2 0 0 0-2 2" /><path d="M19 18v-2a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v2" /><path d="M5 18v-2a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v2" /><path d="M12 12a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2" /><path d="M16 12a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2" /></svg>7 Seats</span>
              <span className="flex items-center"><svg xmlns="http://www.w3.org/2000/svg" width={18} height={18} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" className="mr-1 text-pink-500"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z" /><line x1={12} x2={12} y1={9} y2={13} /></svg>Automatic</span>
@@ -42,10 +42,10 @@ const Car_Rental = () => {
          </div>
        </div>
        <div className="car-card bg-white rounded-xl shadow-lg overflow-hidden transform transition duration-500 reveal" style={{transitionDelay: '0.4s'}}>
-         <img src="https://placehold.co/600x400/f472b6/ffffff?text=Hatchback" alt="Hatchback Car" className="w-full h-56 object-cover transition-transform duration-300" />
+         <img src="https://w0.peakpx.com/wallpaper/89/425/HD-wallpaper-toyota-etios-studio-2018-cars-compact-cars-2018-toyota-etios-japanese-cars-toyota.jpg" alt="Hatchback Car" className="w-full h-56 object-cover transition-transform duration-300" />
          <div className="p-6">
            <h3 className="text-2xl font-semibold text-indigo-700 mb-2">City Hatchback</h3>
-           <p className="text-gray-600 mb-4 text-sm">Hyundai i20 or similar</p>
+           <p className="text-gray-600 mb-4 text-sm">Toyota Etios</p>
            <div className="flex items-center text-sm text-gray-500 mb-4 space-x-4">
              <span className="flex items-center"><svg xmlns="http://www.w3.org/2000/svg" width={18} height={18} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" className="mr-1 text-pink-500"><path d="M17 18a2 2 0 0 0-2-2H9a2 2 0 0 0-2 2" /><path d="M19 18v-2a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v2" /><path d="M5 18v-2a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v2" /><path d="M12 12a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2" /><path d="M16 12a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2" /></svg>5 Seats</span>
              <span className="flex items-center"><svg xmlns="http://www.w3.org/2000/svg" width={18} height={18} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" className="mr-1 text-pink-500"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z" /><line x1={12} x2={12} y1={9} y2={13} /></svg>Manual</span>

@@ -133,7 +133,7 @@ const Footer = () => {
                 {/* Bottom Footer */}
                 <div className="footer-bottom">
                     <p className="footer-copyright">
-                        &copy; Adventure Tours, 2024. Made with love and care by ThemeDelight
+                        &copy; Adventure Tours, 2024. 
                     </p>
                     <div className="footer-social-links">
                         <button className="social-icon-button">

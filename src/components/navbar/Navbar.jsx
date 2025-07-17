@@ -44,7 +44,7 @@ const Navbar = () => {
                     </Link>
                     <a href="tel:69868168" className="callAnytimeButton">
                         <Phone className="icon" />
-                        Call Anytime (69) -868 168
+                        Call Anytime (+91) 89469 17424
                     </a>
                 </div>
 

@@ -21,9 +21,9 @@ const Slider = () => {
           { title: "Lossless Youths", image: "https://plus.unsplash.com/premium_photo-1661963054563-ce928e477ff3?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" },
           { title: "Estrange Bond", image: "https://images.unsplash.com/photo-1477587458883-47145ed94245?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" },
           { title: "The Gate Keeper", image: "https://images.unsplash.com/photo-1557690756-62754e561982?q=80&w=1819&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" },
-          { title: "Last Trace Of Us", image: "https://images7.alphacoders.com/878/878663.jpg" },
-          { title: "Urban Decay", image: "https://theawesomer.com/photos/2017/07/simon_stalenhag_the_electric_state_6.jpg" },
-          { title: "The Migration", image: "https://da.se/app/uploads/2015/09/simon-december1994.jpg" },
+          { title: "Last Trace Of Us", image: "https://plus.unsplash.com/premium_photo-1697729789803-48b0c82365ff?q=80&w=1661&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" },
+          { title: "Urban Decay", image: "https://plus.unsplash.com/premium_photo-1697729789803-48b0c82365ff?q=80&w=1661&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" },
+          { title: "The Migration", image: "" },
         ].map((item, i) => (
           <li
             key={i}
