@@ -10,7 +10,7 @@ const Navbar = () => {
         { label: 'Home', to: '/' },
         { label: 'Tour Packages', to: '/tour-packages' },
         { label: 'Car Rental', to: '/car-rantal' },
-        { label: 'Gallery', to: '/gallery' },
+        // { label: 'Gallery', to: '/gallery' },
         { label: 'About Us', to: '/about' },
         { label: 'Contact Us', to: '/contact' },
     ];
@@ -19,6 +19,7 @@ const Navbar = () => {
         <nav className="navbar">
             <div className="container">
                 {/* Logo */}
+                
                 <div className="logo">
                     <Link to="/">Travinu</Link>
                 </div>
